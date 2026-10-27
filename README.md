@@ -2,23 +2,6 @@
 
 **Turn any topic into a narrated, illustrated video deck — outline, voice, slides and a final MP4.**
 
-### Live Demo
-
-| Surface | Link |
-|---|---|
-| Local UI | http://localhost:5173 |
-| API health | http://localhost:8000/health |
-
----
-
-## Screenshots
-
-| Composer | Live progress |
-|---|---|
-| Form with topic, slides, language, tone | Stage rail with live encode counter |
-
----
-
 ## What it does
 
 - **Type a topic** → the pipeline drafts an outline, writes narration, synthesises voice, lays out slides and encodes a final MP4.
