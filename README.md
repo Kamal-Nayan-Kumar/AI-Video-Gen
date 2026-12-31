@@ -1,6 +1,6 @@
 # Deckframe
 
-[Narrated walkthrough and case study](https://www.nayan.me/projects/ai-video-gen) · 30s · local render with a silent sample export · English captions
+[Demo video and case study](https://www.nayan.me/projects/ai-video-gen) · 30s · local render with a silent sample export · English captions
 
 **Turn any topic into a narrated, illustrated video deck — outline, voice, slides and a final MP4.**
 
